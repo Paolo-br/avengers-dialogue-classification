@@ -1,0 +1,25 @@
+Condition,Split,Model,N_train,N_test,Accuracy,Macro_F1
+reference,random,tfidf_logistic_regression,3596,893,0.43561030235162373,0.2239523812671517
+reference,random,tfidf_linear_svm,3596,893,0.4221724524076148,0.28084253731418024
+reference,Avengers: Age of Ultron,tfidf_logistic_regression,3917,572,0.3146853146853147,0.17030475826798427
+reference,Avengers: Age of Ultron,tfidf_linear_svm,3917,572,0.29895104895104896,0.20680942042788283
+reference,Avengers: Endgame,tfidf_logistic_regression,3964,524,0.27099236641221375,0.13374989118023173
+reference,Avengers: Endgame,tfidf_linear_svm,3964,524,0.2862595419847328,0.21120350165182677
+reference,The Avengers,tfidf_logistic_regression,3954,526,0.34220532319391633,0.20356251415517954
+reference,The Avengers,tfidf_linear_svm,3954,526,0.31368821292775667,0.21301119092954632
+without_tony,random,tfidf_logistic_regression,2224,554,0.45126353790613716,0.2683168522816667
+without_tony,random,tfidf_linear_svm,2224,554,0.40974729241877256,0.3149830102891342
+without_tony,Avengers: Age of Ultron,tfidf_logistic_regression,2373,405,0.30617283950617286,0.1829738783986495
+without_tony,Avengers: Age of Ultron,tfidf_linear_svm,2373,405,0.2617283950617284,0.20733336264356245
+without_tony,Avengers: Endgame,tfidf_logistic_regression,2388,389,0.29562982005141386,0.17802522091838197
+without_tony,Avengers: Endgame,tfidf_linear_svm,2388,389,0.29048843187660667,0.2381429250288834
+without_tony,The Avengers,tfidf_logistic_regression,2396,378,0.30423280423280424,0.17477983073093065
+without_tony,The Avengers,tfidf_linear_svm,2396,378,0.29894179894179895,0.20957830716690204
+reduced_tony,random,tfidf_logistic_regression,2694,893,0.3561030235162374,0.23474877145745252
+reduced_tony,random,tfidf_linear_svm,2694,893,0.3527435610302352,0.27188714101945394
+reduced_tony,Avengers: Age of Ultron,tfidf_logistic_regression,2843,572,0.263986013986014,0.17355951301126962
+reduced_tony,Avengers: Age of Ultron,tfidf_linear_svm,2843,572,0.2534965034965035,0.20928751211611318
+reduced_tony,Avengers: Endgame,tfidf_logistic_regression,2858,524,0.2366412213740458,0.15137239979076633
+reduced_tony,Avengers: Endgame,tfidf_linear_svm,2858,524,0.26145038167938933,0.22209599643490585
+reduced_tony,The Avengers,tfidf_logistic_regression,2866,526,0.2623574144486692,0.16651454012600153
+reduced_tony,The Avengers,tfidf_linear_svm,2866,526,0.25475285171102663,0.19607957849925525
